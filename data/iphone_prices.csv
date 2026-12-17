@@ -4707,3 +4707,7 @@ timestamp,product,capacity,shop,price,cost_price,profit,decision,previous_delta,
 2026-12-17T00:48:11.287148+00:00,iPhone 17 Pro 512GB,512GB,海峡通信,180000,214800,-34800,WAIT,0,,ok,損益が監視ライン以下,https://www.mobile-ichiban.com/Prod/1/01/36
 2026-12-17T00:48:11.287148+00:00,iPhone 17 Pro Max 256GB,256GB,海峡通信,196500,194800,1700,SELL,0,,ok,売却目標に到達,https://www.mobile-ichiban.com/Prod/1/01/37
 2026-12-17T00:48:11.287148+00:00,iPhone 17 Pro Max 512GB,512GB,海峡通信,196500,229800,-33300,WAIT,0,,ok,損益が監視ライン以下,https://www.mobile-ichiban.com/Prod/1/01/37
+2026-12-17T06:58:18.642390+00:00,iPhone 17 Pro 256GB,256GB,海峡通信,180000,179800,200,SELL,0,0,ok,売却目標に到達,https://www.mobile-ichiban.com/Prod/1/01/36
+2026-12-17T06:58:18.642390+00:00,iPhone 17 Pro 512GB,512GB,海峡通信,204500,214800,-10300,WAIT,24500,0,ok,"前回比 +24,500円",https://www.mobile-ichiban.com/Prod/1/01/36
+2026-12-17T06:58:18.642390+00:00,iPhone 17 Pro Max 256GB,256GB,海峡通信,196500,194800,1700,SELL,0,0,ok,売却目標に到達,https://www.mobile-ichiban.com/Prod/1/01/37
+2026-12-17T06:58:18.642390+00:00,iPhone 17 Pro Max 512GB,512GB,海峡通信,220000,229800,-9800,WAIT,23500,0,ok,"前回比 +23,500円",https://www.mobile-ichiban.com/Prod/1/01/37
